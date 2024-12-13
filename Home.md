@@ -37,5 +37,17 @@ I first started with turning the algorithm's pseudocode into an finite state mac
 After I confirmed that matrix multiplication with integers was working, I started to play around with fixed point numbers. I learned how to perform basic addition and multiplication with these binary values. I decided to go with the 10 int bits and 6 fractional bits as I would be able to have big numbers as well as decimal accuracy. It took some trial and error but I was able to get the fixed point operations working. This accomplished my two major goals for this project. 
 
 
-## Timeline and Iterations
+## Timeline
+
+Over 40 hours of work
+
+Began: Nov 21
+
+Integer multiplication works: Dec 5
+
+Fixed point multiplication works: Dec 7
+
+Testing and documentation begins: Dec 8
+
+Completed: Dec 13
 
