@@ -1,2 +1,8 @@
-# Project Description
+## Project Description
+
+## Approach
+
+## Algorithm
+
+## Timeline and Iterations
 
