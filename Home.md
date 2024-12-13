@@ -17,8 +17,7 @@ input matrices A and B
 initialize C with zeros to be the appropriate size
 
 for i =1 to n:
-
-sum = 0 and equates C to sum
+     sum = 0 and equates C to sum
 
 for j = [1:n]
 
