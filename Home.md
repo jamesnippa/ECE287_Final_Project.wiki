@@ -10,9 +10,16 @@ The project was tested to be successful with 3x3 operations as well as 5x5 opera
 
 While nxn operations work, it remains untested whether the multiplication of matrices of different sizes work. 
 
+## Algorithm
+
 ## Approach
 
-## Algorithm
+Before I began work on this final project, I made a check list of things to complete. This checklist made the complicated problem of matrix multiplication easier to approach. 
+
+I first started with turning the algorithm's pseudocode into an finite state machine. I then tested the FSM to make sure that the flow of the states was as designed. After concluding that it was working as intended, I created three individual memories for matrix A, B, and C. I then initialized numbers and confirmed that multiplication with integers worked. 
+
+After I confirmed that matrix multiplication with integers was working, I then started to work with fixed point numbers. I learned how to perform basic addition and multiplication with these fixed point values. I decided to go with the 10 int bits and 6 fractional bits as I would be able to have big numbers as well as decimal accuracy. 
+
 
 ## Timeline and Iterations
 
