@@ -18,7 +18,7 @@ Before I began work on this final project, I made a check list of things to comp
 
 I first started with turning the algorithm's pseudocode into an finite state machine. I then tested the FSM to make sure that the flow of the states was as designed. After concluding that it was working as intended, I created three individual memories for matrix A, B, and C. I then initialized numbers and confirmed that multiplication with integers worked. 
 
-After I confirmed that matrix multiplication with integers was working, I then started to work with fixed point numbers. I learned how to perform basic addition and multiplication with these fixed point values. I decided to go with the 10 int bits and 6 fractional bits as I would be able to have big numbers as well as decimal accuracy. 
+After I confirmed that matrix multiplication with integers was working, I started to play around with fixed point numbers. I learned how to perform basic addition and multiplication with these binary values. I decided to go with the 10 int bits and 6 fractional bits as I would be able to have big numbers as well as decimal accuracy. It took some trial and error but I was able to get the fixed point operations working. This accomplished my two major goals for this project. 
 
 
 ## Timeline and Iterations
