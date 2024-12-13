@@ -18,7 +18,7 @@ initialize C with zeros to be the appropriate size
 
 for i =1 to n:
 
-&nbsp;sum = 0 and equates C to sum
+sum = 0 and equates C to sum
 
 for j = [1:n]
 
