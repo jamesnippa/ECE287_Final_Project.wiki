@@ -6,9 +6,9 @@ YouTube Video Demo: https://youtu.be/Sp30geG_HyI?si=7r89aNpeSQMMIc9E
 
 This final project performs matrix multiplication with fixed point numbers and then displays the resulting matrix on 5 seven segment displays (3 Integer and 2 decimal). The size of each index in the matrices is 16 bits. With the fixed point numbers there are 10 integer bits and 6 fractional bits. The largest number that can be displayed is 1023.98. 
 
-The project was tested to be successful with 3x3 operations as well as 5x5 operations. It is a reasonable assumption that generally it is good for nxn operations.
+The project was tested to be successful with 3x3 operations as well as 5x5 operations. It is designed to work for all nxn operations.
 
-While nxn operations work, it remains untested whether the multiplication of matrices of different sizes work. 
+While nxn operations work, it remains untested whether the multiplication of non square matrices(mxn) work. I believe that by changing some parameters, this would be able to be implemented. 
 
 ## Algorithm
 
@@ -34,7 +34,7 @@ Before I began work on this final project, I made a check list of things to comp
 
 I first started with turning the algorithm's pseudocode into an finite state machine. I then tested the FSM to make sure that the flow of the states was as designed. After concluding that it was working as intended, I created three individual memories for matrix A, B, and C. I then initialized numbers and confirmed that multiplication with integers worked. 
 
-After I confirmed that matrix multiplication with integers was working, I started to play around with fixed point numbers. I learned how to perform basic addition and multiplication with these binary values. I decided to go with the 10 int bits and 6 fractional bits as I would be able to have big numbers as well as decimal accuracy. It took some trial and error but I was able to get the fixed point operations working. This accomplished my two major goals for this project. 
+After I confirmed that matrix multiplication with integers was working, I implemented fixed point numbers. I learned how to perform basic addition and multiplication with these binary values. I decided to go with the 10 int bits and 6 fractional bits as I would be able to have big numbers as well as decimal accuracy. It took some trial and error but I was able to get the fixed point operations working. This accomplished my two major goals for this project. 
 
 
 ## Timeline
