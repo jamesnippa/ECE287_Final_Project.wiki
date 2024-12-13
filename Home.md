@@ -13,12 +13,19 @@ While nxn operations work, it remains untested whether the multiplication of mat
 ## Algorithm
 
 input matrices A and B
+
 initialize C with zeros to be the appropriate size
+
 for i =1 to n:
+
 sum = 0 and equates C to sum
+
 for j = [1:n]
+
 sum = sum + (A(ij) * B(ij)
+
 store C(ij) = sum
+
 output C when the loop is finished
 
 ## Approach
