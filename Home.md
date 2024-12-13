@@ -51,3 +51,7 @@ Testing and documentation begins: Dec 8
 
 Completed: Dec 13
 
+## Citations
+
+https://en.wikipedia.org/wiki/Matrix_multiplication_algorithm
+
